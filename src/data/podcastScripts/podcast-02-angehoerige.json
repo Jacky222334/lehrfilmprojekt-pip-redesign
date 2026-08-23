@@ -1,0 +1,192 @@
+{
+  "id": "podcast-02-angehoerige",
+  "title": "Was braucht mein Gegenüber gerade?",
+  "speakers": {
+    "EULE": "ELEVENLABS_VOICE_EULE",
+    "MIA": "ELEVENLABS_VOICE_MIA",
+    "JONAS": "ELEVENLABS_VOICE_JONAS",
+    "LEA": "ELEVENLABS_VOICE_LEA"
+  },
+  "segments": [
+    {
+      "speaker": "JONAS",
+      "text": "Okay, diesmal bin ich verwirrt."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Nur diesmal?"
+    },
+    {
+      "speaker": "JONAS",
+      "text": "[dryly] Danke, Mia."
+    },
+    {
+      "speaker": "LEA",
+      "text": "[laughs softly]\nheh."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Ich meine es ernst. Als Arzt habe ich doch medizinische Informationen. Also muss ich sie erklären."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Natürlich."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Aber jetzt kommt bestimmt wieder ein «aber»."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[slightly amused] Aber."
+    },
+    {
+      "speaker": "MIA",
+      "text": "[laughs]\nheh."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Die entscheidende Frage ist: Welche Information braucht Ihr Gegenüber gerade?"
+    },
+    {
+      "speaker": "LEA",
+      "text": "Beim Angehörigen im Film hatte ich das Gefühl, dass er gar nicht zuerst eine medizinische Erklärung wollte."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Er war einfach völlig verzweifelt."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Aber vielleicht braucht gerade jemand, der verzweifelt ist, besonders klare Fakten."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Das kann durchaus sein."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Aha!"
+    },
+    {
+      "speaker": "EULE",
+      "text": "Nur müssen wir es herausfinden."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Also nicht automatisch entscheiden: Emotion gleich keine Information."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Genau. Kommunikation bedeutet nicht, Informationen zurückzuhalten. Es geht darum, die Agenda des Gegenübers zu erkennen."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Und wenn jemand sagt: «Ich weiss nicht, wie es weitergehen soll» …"
+    },
+    {
+      "speaker": "LEA",
+      "text": "… kann das heissen: «Was ist der Therapieplan?»"
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Oder: «Wie soll ich das psychisch schaffen?»"
+    },
+    {
+      "speaker": "EULE",
+      "text": "Oder beides."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Und wie finde ich das heraus?"
+    },
+    {
+      "speaker": "EULE",
+      "text": "Mit einer überraschend komplexen Technik."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Oh nein."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[playfully] Fragen."
+    },
+    {
+      "speaker": "MIA",
+      "text": "[laughs softly] Professor Eule."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Zum Beispiel: «Was beschäftigt Sie im Moment am meisten?»"
+    },
+    {
+      "speaker": "LEA",
+      "text": "Oder: «Möchten Sie zuerst über die nächsten medizinischen Schritte sprechen oder darüber, wie es für Sie gerade ist?»"
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Das gibt dem Gegenüber eine Wahl."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Und es verhindert, dass wir eine perfekte medizinische Antwort auf eine Frage geben, die niemand gestellt hat."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Und wenn wir Informationen geben, bitte nicht fünf Fachbegriffe in einem Atemzug."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Mammographie, Sonographie, Biopsie …"
+    },
+    {
+      "speaker": "LEA",
+      "text": "Jonas."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Ja, ja."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[calm] Kleine Informationseinheiten. Verständliche Sprache. Dann prüfen, was angekommen ist."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Also nicht nur: «Haben Sie Fragen?»"
+    },
+    {
+      "speaker": "EULE",
+      "text": "Richtig. Diese Frage wird erstaunlich häufig mit «Nein» beantwortet."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Vielleicht besser: «Was möchten Sie davon nochmals genauer erklärt haben?»"
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Also gut. Eure Aufgabe."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Ein Angehöriger sitzt vor euch und sagt:"
+    },
+    {
+      "speaker": "MIA",
+      "text": "[somber, exhales] «Ich weiss überhaupt nicht, wie es jetzt weitergehen soll.»"
+    },
+    {
+      "speaker": "LEA",
+      "text": "Antwortet zunächst mit genau einem Satz."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Und in diesem Satz dürft ihr noch keine Therapie erklären."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[gentle, inhales] Versucht zuerst herauszufinden, welche Frage hinter diesem Satz steckt.\n[pause]"
+    }
+  ]
+}

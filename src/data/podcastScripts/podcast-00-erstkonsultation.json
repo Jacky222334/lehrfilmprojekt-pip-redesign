@@ -1,0 +1,112 @@
+{
+  "id": "podcast-00-erstkonsultation",
+  "title": "Hat sie zuerst erzählen dürfen?",
+  "speakers": {
+    "EULE": "ELEVENLABS_VOICE_EULE",
+    "MIA": "ELEVENLABS_VOICE_MIA",
+    "JONAS": "ELEVENLABS_VOICE_JONAS",
+    "LEA": "ELEVENLABS_VOICE_LEA"
+  },
+  "segments": [
+    {
+      "speaker": "MIA",
+      "text": "Die Patientin sagt fast sofort: Knoten in der Brust. Und Angst, dass es Krebs ist."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "[thoughtful, inhales] Der Arzt fragt zuerst: Was kann ich für Sie tun? Das fand ich eigentlich in Ordnung. Offen."
+    },
+    {
+      "speaker": "LEA",
+      "text": "[inhales]\nHm. Aber danach kommt sehr schnell das Programm: Fragen stellen, dann untersuchen."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[curious, calm] Was habt ihr denn gehört — neben dem Knoten?"
+    },
+    {
+      "speaker": "MIA",
+      "text": "Dass sie überfordert ist. Stillen, wenig Schlaf, neue Situation. Und dass sie Angst hat, Zeit zu stehlen."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Medizinisch muss man den Knoten trotzdem abklären. Links oben, walnussgross, nicht schmerzhaft."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Ja. Aber sie hat die Angst zuerst genannt. Nicht die Grösse."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[inhales]\nExactly. [brief pause] Zwei Angebote in einem Satz: ein Befund und eine Sorge. Welches hat der Arzt aufgenommen?"
+    },
+    {
+      "speaker": "MIA",
+      "text": "Er sagt: Da verstehe ich Sie natürlich. Das klingt warm."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Und im nächsten Satz: Ich stelle jetzt ein paar Fragen. Und danach untersuche ich Sie."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Das ist doch transparent. Die Patientin weiss, was kommt."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[measured, inhales] Transparent ja. Gehört ist damit noch nicht die Angst. Woran merkt ihr, dass jemand wirklich gehört wurde?"
+    },
+    {
+      "speaker": "MIA",
+      "text": "[quietly, inhales] Wenn man die Angst noch einmal aufnimmt. Nicht nur den Ort des Knotens."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Oder eine Pause. Nach «Krebs». Bevor der Fragenkatalog beginnt."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Familie, Ernährung, Sport, Baby — das braucht man für die Anamnese."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Man braucht es. Die Reihenfolge entscheidet, ob die Patientin sich als Fall oder als Person fühlt."
+    },
+    {
+      "speaker": "MIA",
+      "text": "[somber, exhales] Ich hätte nach dem Krebs-Wort einfach gewartet."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Und gefragt: Was macht Ihnen im Moment am meisten Sorge — der Knoten, oder dass Sie niemandem zur Last fallen?"
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Das klingt fast zu einfach. Der Knoten muss ja trotzdem getastet werden."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[gentle, inhales] Die Untersuchung fällt nicht aus. Sie kommt nur eine Atmung später."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Wahrnehmen. Warten. Dann die Untersuchung. Der Knoten wird nicht unsicherer, wenn die Angst zuerst Platz hat."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Dann seid jetzt ihr dran."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Denkt an den Satz: Ich habe Angst, dass es Krebs sein könnte."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Was wäre euer erster Satz gewesen — bevor ihr nach Grösse und Familie fragt?"
+    },
+    {
+      "speaker": "EULE",
+      "text": "[calm, reflective, exhales] Nicht allgemein: «Ich wäre empathisch.» Ein konkreter Satz reicht."
+    }
+  ]
+}

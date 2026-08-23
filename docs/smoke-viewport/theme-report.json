@@ -1,0 +1,95 @@
+{
+  "theme_checks": [
+    {
+      "theme": "retro",
+      "route": "/#/",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "theme": "retro",
+      "route": "/#/film",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "theme": "retro",
+      "route": "/#/quiz",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "theme": "retro",
+      "route": "/#/agent",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "theme": "retro",
+      "route": "/#/podcast",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "theme": "clinical",
+      "route": "/#/",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "theme": "clinical",
+      "route": "/#/film",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "theme": "clinical",
+      "route": "/#/quiz",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "theme": "clinical",
+      "route": "/#/agent",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "theme": "clinical",
+      "route": "/#/podcast",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "theme": "pixel",
+      "route": "/#/",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "theme": "pixel",
+      "route": "/#/film",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "theme": "pixel",
+      "route": "/#/quiz",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "theme": "pixel",
+      "route": "/#/agent",
+      "ok": true,
+      "note": ""
+    },
+    {
+      "theme": "pixel",
+      "route": "/#/podcast",
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "style_lab": "http://127.0.0.1:5176/#/"
+}

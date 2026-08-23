@@ -1,0 +1,152 @@
+{
+  "id": "podcast-01-diagnose",
+  "title": "Eine schlechte Nachricht gut überbringen?",
+  "speakers": {
+    "EULE": "ELEVENLABS_VOICE_EULE",
+    "MIA": "ELEVENLABS_VOICE_MIA",
+    "JONAS": "ELEVENLABS_VOICE_JONAS",
+    "LEA": "ELEVENLABS_VOICE_LEA"
+  },
+  "segments": [
+    {
+      "speaker": "MIA",
+      "text": "[sighs softly] Puh. Also … die Diagnose-Szene fand ich schon ziemlich beklemmend."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "[thoughtful, inhales] Ja, aber irgendwann muss man es doch sagen. Und medizinisch war die Information ja korrekt."
+    },
+    {
+      "speaker": "LEA",
+      "text": "[inhales]\nHm. Aber ist «medizinisch korrekt» eigentlich dasselbe wie «gut kommuniziert»?"
+    },
+    {
+      "speaker": "EULE",
+      "text": "[curious, calm] Gute Frage. Woran würdet ihr denn erkennen, ob eine schlechte Nachricht gut vermittelt wurde?"
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Na ja … die Patientin muss am Ende verstanden haben, was sie hat."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Und ich würde wissen wollen, wie es ihr damit geht."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Und vielleicht auch, wie viel sie in diesem Moment überhaupt aufnehmen kann."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[inhales]\nExactly. [brief pause] Damit habt ihr bereits drei Ebenen: Information, Emotion und Aufnahmefähigkeit."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Aber irgendwann kommt trotzdem dieser Moment: Man muss sagen, dass es Krebs ist."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Ja. Klar und verständlich. Schwierige Nachrichten werden nicht leichter, wenn wir sie sprachlich verstecken."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Und danach würde ich wahrscheinlich sofort versuchen, etwas Hoffnungsvolles zu sagen."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Ich auch. So etwas wie: «Wir haben gute Behandlungsmöglichkeiten.»"
+    },
+    {
+      "speaker": "LEA",
+      "text": "Aber vielleicht ist das schon zu schnell."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[measured, inhales] Genau dort wird es interessant. Was passiert unmittelbar nachdem ein Mensch eine solche Nachricht hört?"
+    },
+    {
+      "speaker": "MIA",
+      "text": "[somber, exhales] Wahrscheinlich … erst einmal gar nichts."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Oder sehr viel. Aber innerlich."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Also eine Pause?"
+    },
+    {
+      "speaker": "EULE",
+      "text": "Ja. Eine echte Pause. Nicht zwei Sekunden warten, damit man mit dem nächsten Informationsblock beginnen kann."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Aber wenn die Patientin Angst bekommt, möchte ich sie doch beruhigen."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Das ist ein sehr verständlicher Impuls."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Nur … «Machen Sie sich keine Sorgen» hilft wahrscheinlich nicht besonders."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Vor allem, wenn wir noch gar nicht wissen, was genau ihr gerade Sorgen macht."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Genau. Statt die Emotion sofort kleiner zu machen, können wir sie zuerst wahrnehmen."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Zum Beispiel: «Ich sehe, dass Sie das gerade sehr trifft.»"
+    },
+    {
+      "speaker": "LEA",
+      "text": "Oder: «Was geht Ihnen im Moment durch den Kopf?»"
+    },
+    {
+      "speaker": "JONAS",
+      "text": "[exhales]\nDas klingt fast zu einfach."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[slightly amused] Gute Kommunikation besteht erstaunlich oft aus einfachen Dingen."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Wahrnehmen. Warten. Nachfragen."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Dann seid jetzt ihr dran."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Denkt noch einmal an die Diagnose-Szene zurück."
+    },
+    {
+      "speaker": "LEA",
+      "text": "An welcher Stelle hättet ihr bewusst nichts gesagt?"
+    },
+    {
+      "speaker": "EULE",
+      "text": "[calm, reflective, exhales] Und nach dieser Pause: Was wäre euer erster Satz gewesen?"
+    },
+    {
+      "speaker": "MIA",
+      "text": "Nicht allgemein: «Ich wäre empathisch.»"
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Sondern wirklich der Satz."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Was sagt ihr der Patientin?\n[pause]"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "PIP — Patient Interaction Practice",
+  "short_name": "PIP",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0054A6",
+  "theme_color": "#0054A6",
+  "orientation": "portrait"
+}

@@ -1,0 +1,184 @@
+{
+  "id": "podcast-03-palliativ",
+  "title": "Manchmal kann man es nicht reparieren",
+  "speakers": {
+    "EULE": "ELEVENLABS_VOICE_EULE",
+    "MIA": "ELEVENLABS_VOICE_MIA",
+    "JONAS": "ELEVENLABS_VOICE_JONAS",
+    "LEA": "ELEVENLABS_VOICE_LEA"
+  },
+  "segments": [
+    {
+      "speaker": "MIA",
+      "text": "[quietly, inhales] Der letzte Abschnitt ist mir ziemlich nahegegangen."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Mir auch."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Ich fand vor allem schwierig, dass man dauernd das Gefühl hat, irgendetwas tun zu müssen."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Das ist ein sehr ärztlicher Reflex."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Schmerzen behandeln. Medikamente anpassen. Symptome kontrollieren."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Alles wichtige Aufgaben."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Aber nicht die einzigen."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Genau."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Die Patientin sagt irgendwann sinngemäss: «Ich kann nicht mehr kämpfen.»"
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Und ich hätte sofort über Schmerztherapie nachgedacht."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Das ist medizinisch nachvollziehbar."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Aber dann antworte ich auf «Ich habe Schmerzen» und vielleicht nicht auf «Ich kann nicht mehr»."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[approving] Genau."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Okay. Was sage ich dann?"
+    },
+    {
+      "speaker": "MIA",
+      "text": "«Ich verstehe genau, wie Sie sich fühlen»?"
+    },
+    {
+      "speaker": "EULE",
+      "text": "Vorsicht."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Ja … stimmt."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Verstehen wir wirklich genau, wie es für diesen Menschen ist?"
+    },
+    {
+      "speaker": "LEA",
+      "text": "Wahrscheinlich nicht."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Wir können aber benennen, was wir wahrnehmen."
+    },
+    {
+      "speaker": "MIA",
+      "text": "«Sie wirken völlig erschöpft.»"
+    },
+    {
+      "speaker": "LEA",
+      "text": "«Ich höre, dass Sie gerade keine Kraft mehr haben.»"
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Und das nennt man Validierung?"
+    },
+    {
+      "speaker": "EULE",
+      "text": "Unter anderem. Wir erkennen die Erfahrung des Gegenübers an, ohne so zu tun, als könnten wir sie vollständig nachempfinden."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Und danach darf ich trotzdem die Schmerzmedikation anpassen?"
+    },
+    {
+      "speaker": "EULE",
+      "text": "Selbstverständlich."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Empathie oder Behandlung ist also die falsche Alternative."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Es braucht beides."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Genau."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Und wenn ich wirklich nichts mehr reparieren kann?\n[brief pause]"
+    },
+    {
+      "speaker": "EULE",
+      "text": "Dann ist das eine der Situationen, in denen wir lernen müssen, dass ärztliches Handeln nicht ausschliesslich Reparieren bedeutet."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Man kann bleiben."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Zuhören."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Aushalten."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Und Symptome behandeln. Orientierung geben. Verlässlich sein."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Das klingt gleichzeitig einfacher und schwieriger."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Das ist es auch."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Jetzt seid ihr dran."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Eine Patientin sagt:"
+    },
+    {
+      "speaker": "MIA",
+      "text": "[weary, quietly, exhales] «Ich kann einfach nicht mehr.»"
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Ihr dürft nicht sofort beruhigen."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Und noch keine medizinische Lösung anbieten."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[softly, exhales] Was ist euer erster Satz?\n[long pause]"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": "podcast-04-transfer",
+  "title": "Was nehmen wir aus Frau Wittwer mit?",
+  "speakers": {
+    "EULE": "ELEVENLABS_VOICE_EULE",
+    "MIA": "ELEVENLABS_VOICE_MIA",
+    "JONAS": "ELEVENLABS_VOICE_JONAS",
+    "LEA": "ELEVENLABS_VOICE_LEA"
+  },
+  "segments": [
+    {
+      "speaker": "MIA",
+      "text": "[quietly, inhales] Professor Eule?"
+    },
+    {
+      "speaker": "EULE",
+      "text": "Ja?"
+    },
+    {
+      "speaker": "MIA",
+      "text": "Ich glaube, diesmal möchte ich gar nicht sofort wissen, was richtig gewesen wäre.\n[brief pause]"
+    },
+    {
+      "speaker": "EULE",
+      "text": "Das ist vielleicht eine der wichtigsten Erkenntnisse des ganzen Falls."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Wir haben die Patientin praktisch durch die ganze Krankheitsgeschichte begleitet."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Und ständig mussten wir Entscheidungen treffen."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Wie wir informieren."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Was wir medizinisch empfehlen."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Wie wir auf Angst reagieren."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Und was wir tun, wenn jemand verzweifelt ist."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Im letzten Teil hatte ich wieder diesen Reflex: Wir müssen jetzt irgendetwas tun."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Ja."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Und helfen wollen ist doch grundsätzlich richtig."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Natürlich."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Aber eine gute Absicht macht nicht automatisch jede Handlung richtig."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Genau."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Das zieht sich eigentlich durch den ganzen Fall."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Wie meinst du das?"
+    },
+    {
+      "speaker": "MIA",
+      "text": "Beim Diagnosegespräch wollte jemand beruhigen."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Beim nächsten Gespräch wollte jemand möglichst vollständig informieren."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Und in der Krise wollte jemand unbedingt handeln."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Eigentlich alles verständliche Absichten."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Und was fehlt, wenn wir nur auf unsere Absicht schauen?\n[brief pause]"
+    },
+    {
+      "speaker": "LEA",
+      "text": "Die Wirkung."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Was kommt beim Gegenüber tatsächlich an?"
+    },
+    {
+      "speaker": "MIA",
+      "text": "Und was braucht dieser Mensch gerade?"
+    },
+    {
+      "speaker": "EULE",
+      "text": "Genau."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Dann ist gute Kommunikation also keine Sammlung perfekter Sätze."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Nein."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Sie beginnt mit Wahrnehmen."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Zuhören."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Nachfragen."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Verständlich informieren."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Emotionen Raum geben."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Und trotzdem professionell handeln."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[warmly] Sehr gut."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Das war jetzt verdächtig wenig Professor Eule."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Stimmt. Sonst kommt doch irgendwann noch eine Definition."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[amused] Vielleicht braucht ihr mich langsam weniger."
+    },
+    {
+      "speaker": "LEA",
+      "text": "Das wäre ja eigentlich das Ziel."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Genau."
+    },
+    {
+      "speaker": "MIA",
+      "text": "Dann schaut noch einmal auf euren eigenen Weg durch den Fall Frau Wittwer."
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Welche Entscheidung würdet ihr heute wieder genauso treffen?"
+    },
+    {
+      "speaker": "LEA",
+      "text": "Und welche würdet ihr verändern?"
+    },
+    {
+      "speaker": "MIA",
+      "text": "Denkt an eine konkrete Szene."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Nicht: «Ich wäre empathischer.»"
+    },
+    {
+      "speaker": "JONAS",
+      "text": "Nicht: «Ich würde besser informieren.»"
+    },
+    {
+      "speaker": "LEA",
+      "text": "Sondern wirklich der Satz."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[slow, reflective, exhales] Was würden Sie diesem Menschen jetzt sagen?\n[long pause]"
+    },
+    {
+      "speaker": "MIA",
+      "text": "Ein Satz reicht.\n[softly]"
+    },
+    {
+      "speaker": "EULE",
+      "text": "Denn dort beginnt der Transfer vom Wissen zum kommunikativen Handeln."
+    }
+  ]
+}

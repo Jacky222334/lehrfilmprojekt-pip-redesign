@@ -1,0 +1,193 @@
+{
+  "id": "podcast-05-drei-kaestchen",
+  "title": "Drei Kaestchen sind noch kein Modell",
+  "speakers": {
+    "OBER_UHU": "EULE",
+    "PIP_BIO": "JONAS",
+    "PIP_PSY": "MIA",
+    "PIP_SOZ": "LEA",
+    "EULE": "LEA"
+  },
+  "segments": [
+    {
+      "speaker": "OBER_UHU",
+      "text": "[JINGLE: Drei helle Piepser, dann tiefer U-hu.] Sonderpodcast der PSY. Thema heute: Drei Kaestchen sind noch kein Modell."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[schnell] Also kurz gesagt: Das biopsychosoziale Modell abschaffen?"
+    },
+    {
+      "speaker": "PIP_BIO",
+      "text": "Bitte nicht. Ich mag Biomarker, aber ich weiss: Das reicht nicht allein."
+    },
+    {
+      "speaker": "PIP_PSY",
+      "text": "Ich mag Erleben und Beziehung, aber ich weiss auch: Wir muessen es messbar und pruefbar machen."
+    },
+    {
+      "speaker": "PIP_SOZ",
+      "text": "Und ich erinnere daran: Wohnsituation, Arbeit und Ungleichheit sind nicht Dekoration. Sie veraendern Verlaeufe."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "Sehr gut. Heute gibt es vier Dinge: Was Engel wollte. Warum die Kritik berechtigt ist. Wie die Roadmap aussieht. Und was ihr im ersten Semester direkt mitnehmen koennt."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "[ATMO: ruhiger Nachtwald, kurze Pause.] Erstens: Engel wollte nicht weniger Biologie. Er wollte mehr Wirklichkeit."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "Verschachtelte Systeme: Molekuele, Zellen, Organe, Person, Beziehung, Institution, Gesellschaft. Effekte laufen in beide Richtungen und mit Rueckkopplungen."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Also alles mit allem?"
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "Nein. Genau das ist der Fehler. Ein gutes Modell sagt nicht alles. Es sagt: welche Kette, unter welchen Bedingungen, in welcher Zeit."
+    },
+    {
+      "speaker": "PIP_PSY",
+      "text": "Beispielkette: Stress stoert Schlaf. Schlaf veraendert Entzuendung. Entzuendung und Erschoepfung verstaerken depressive Symptome. Symptome fuehren zu Rueckzug. Rueckzug verstaerkt Stress."
+    },
+    {
+      "speaker": "PIP_BIO",
+      "text": "Dann sind drei Listen mit Bio, Psycho, Sozial eben nur ein Formular. Noch keine Erklaerung."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "[KURZE ZUSAMMENFASSUNG.] Merksatz eins: Drei Kaestchen helfen beim Sammeln, aber nicht beim Verstehen."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Kritiker sagen: Das Modell erklaert alles und damit nichts."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "Treffer - aber nur gegen schlechte Anwendung. Die richtige Schlussfolgerung ist nicht Abschaffung, sondern Praezision."
+    },
+    {
+      "speaker": "PIP_SOZ",
+      "text": "Und soziale Kritik bleibt gueltig: Wenn Armut, Belastung und Zugangshuerden nicht wirklich modelliert werden, ist das Modell unvollstaendig."
+    },
+    {
+      "speaker": "PIP_PSY",
+      "text": "Aus psychologischer Sicht gilt: Erleben ist nicht Beiwerk. Erwartungen, Angst und Beziehung beeinflussen Verhalten und Biologie."
+    },
+    {
+      "speaker": "PIP_BIO",
+      "text": "Aus biologischer Sicht gilt: Korrelation reicht nicht. Wir brauchen Richtung, Mediatoren, Alternativerklaerungen."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "[KURZE ZUSAMMENFASSUNG.] Merksatz zwei: Kritik ist kein Ende des Modells. Kritik ist der Auftrag, es wissenschaftlich besser zu machen."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "[SFX: vier leise Fluegelschlaege.] Jetzt die Roadmap in vier Federn."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "Feder eins: kausal werden. Mit klaren Hypothesen, gerichteten Graphen, Laengsschnittlogik und robusten Designs."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Ein Pfeil im Diagramm ist also noch kein Beweis?"
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "Genau. Ein Pfeil ist erst einmal eine Behauptung, die Daten widerlegen duerfen."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "Feder zwei: messbar werden. Digitale Phaenotypisierung, wiederholte Kurzbefragungen, Physiologie und Kontextdaten - aber nur mit sauberer Validitaet."
+    },
+    {
+      "speaker": "PIP_BIO",
+      "text": "Viele Daten sind nicht automatisch gute Daten."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "Exakt."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "Feder drei: personalisiert werden. Gleiche Diagnose kann verschiedene Mechanismen haben. Therapie muss zum Mechanismus passen, nicht nur zum Etikett."
+    },
+    {
+      "speaker": "PIP_PSY",
+      "text": "Also manche profitieren mehr von Schlaf- und Emotionsarbeit, andere mehr von antiinflammatorischer oder kombinierter Strategie."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "Feder vier: systemisch eingebettet werden. Interdisziplinaere Versorgung und strukturelle Determinanten gehoeren ins Modell, nicht in die Fussnote."
+    },
+    {
+      "speaker": "PIP_SOZ",
+      "text": "Downstream behandeln und upstream ignorieren ist teuer und oft ineffektiv."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "[KURZE ZUSAMMENFASSUNG.] Merksatz drei: kausal, messbar, personalisiert, systemisch - sonst bleibt das Modell eine Metapher."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "Jetzt ganz praktisch fuer Studierende im ersten Semester: Was bringt euch das morgen in der Uebung?"
+    },
+    {
+      "speaker": "PIP_PSY",
+      "text": "Erstens: Wenn jemand Angst nennt, nicht sofort in Faktenliste fluechten. Kurz spiegeln, dann strukturieren."
+    },
+    {
+      "speaker": "PIP_BIO",
+      "text": "Zweitens: Klinikdaten sind zentral, aber der Verlauf entsteht mit Verhalten, Schlaf, Stress und Adhaerenz im Alltag."
+    },
+    {
+      "speaker": "PIP_SOZ",
+      "text": "Drittens: Fragt nach Lebenskontext, ohne moralischen Ton. Arbeitszeit, Wohnen, Unterstuetzung, Zugang."
+    },
+    {
+      "speaker": "EULE",
+      "text": "Viertens: Bei jeder Fallbesprechung eine Kausalfrage stellen, nicht nur eine Kategorieliste."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "Sehr gut. Vorschlag fuer die naechste Uebung: Notiert zu jedem Fall einen vermuteten Treiber, einen moeglichen Mediator und einen realistischen Hebel fuer Intervention."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "Dann prueft gemeinsam: Was waere in zwei Wochen messbar anders, wenn eure Hypothese stimmt?"
+    },
+    {
+      "speaker": "PIP_BIO",
+      "text": "Das macht aus Theorie ein testbares Mini-Modell."
+    },
+    {
+      "speaker": "PIP_PSY",
+      "text": "Und es macht Lust, genauer hinzuhoeren statt nur schneller zu etikettieren."
+    },
+    {
+      "speaker": "PIP_SOZ",
+      "text": "Und es zeigt: Komplexitaet ist kein Chaos, wenn man sie sauber modelliert."
+    },
+    {
+      "speaker": "EULE",
+      "text": "[leicht ironisch] Also doch kein Abschaffen heute."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "Nein. Heute nicht. Wir bauen es weiter - wissenschaftlich, interdisziplinaer und pruefbar."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "[ABSCHLUSS-ZUSAMMENFASSUNG.] Wenn ihr nur drei Dinge mitnehmt: Erstens, drei Kaestchen sind Startpunkt, nicht Ziel. Zweitens, gute Modelle zeigen Pfeile, Zeiten und Bedingungen. Drittens, die besten Interventionen treffen den Hebel, der mehrere Ebenen gleichzeitig bewegt."
+    },
+    {
+      "speaker": "OBER_UHU",
+      "text": "[JINGLE: Drei Piepser, tiefer Uhu-Ruf.] Quelle dieser Folge: Roland von Kaenel, Applying a causal biopsychosocial model to guide medicine and psychiatry fifty years after Engel. Communications Medicine, 2026, Band sechs, Artikel 322, DOI 10.1038/s43856-026-01700-9."
+    }
+  ]
+}
