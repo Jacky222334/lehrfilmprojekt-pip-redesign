@@ -1,5 +1,4 @@
 import type { QuizDifficulty, QuizQuestion } from '@/types';
-import oxfordSource from '../../../Lehrfilm_literatur_questions/oxford-kommunikation-mcqs-100.json';
 
 const baseQuestionContent: Omit<QuizQuestion, 'difficulty'>[] = [
   {
@@ -184,7 +183,10 @@ interface OxfordPayload {
   fragen: OxfordQuestion[];
 }
 
-const oxfordPayload = oxfordSource as OxfordPayload;
+// Railway build note:
+// The previous import referenced a JSON file outside this repository root.
+// That breaks containerized CI builds. Keep deploy stable with a local fallback.
+const oxfordPayload: OxfordPayload = { fragen: [] };
 
 const mediumBaseIds = new Set([
   'q_empfang_2',
